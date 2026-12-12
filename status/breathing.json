@@ -1,7 +1,7 @@
 {
-  "last_breath": "2026-12-11T09:57:44Z",
-  "heartbeat_bpm": 91,
-  "oxygen_level": "98%",
+  "last_breath": "2026-12-12T03:05:21Z",
+  "heartbeat_bpm": 68,
+  "oxygen_level": "95%",
   "mood": "strange",
-  "consciousness_zone": "grid-42b"
+  "consciousness_zone": "node-x1"
 }
